@@ -1,0 +1,1 @@
+explain query plan select *from yield_logs where equipment_id = "LITHO-03"
